@@ -26,7 +26,7 @@
 
 ## 📚 Research interests I'm exploring
 
-- **Efficient AI:** knowledge distillation, quantization, pruning, edge deployment
+- **Efficient AI:** Quantization, pruning, edge deployment
 - **LLMs:** fine-tuning (LoRA), alignment (RLHF, DPO), mixture of experts
 - **Architectures:** Transformers, Vision Transformers, diffusion models, GANs
 - **Reinforcement learning:** DQN, PPO
@@ -39,6 +39,7 @@
 - **Mars Terrain Classification**: ResNet18 fine-tuned on 65k NASA HiRISE images (94.8% test accuracy, 0.80 macro-F1)
 - **CacheGuardian**: Semantic cache for LLMs that blocks false-positive hits (0/31 on hand-written entity traps)
 - **InterviewMate**: Real-time voice interview simulator (speech-to-text, LLM agent, text-to-speech), co-developed with a teammate
+- **Knowledge Distillation**: ResNet18 compressed into a 118x smaller CNN; distillation adds 3.28 points on CIFAR-10
 
 ## 📡 IoT projects
 
