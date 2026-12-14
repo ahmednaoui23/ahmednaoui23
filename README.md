@@ -3,7 +3,7 @@
 <p align="center">AI & Embedded Systems Engineer in the making, building intelligent systems from the sensor to the model.</p>
 
 <p align="center">
-  💼 <a href="https://linkedin.com/in/ahmed-naoui-6b0a54348">LinkedIn</a>
+  💼 <a href="https://linkedin.com/in/ahmed-naoui-6b0a54348">LinkedIn</a> · 📫 <a href="mailto:naouia713@gmail.com">Email</a>
 </p>
 
 ---
@@ -18,33 +18,60 @@
 
 ## 🛠️ Toolbox
 
-**AI & Data**
+**AI & Deep Learning**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**LLMs & Agents**
+
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
 
-**Embedded**
+**Embedded & IoT**
 
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![C](https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![CAN bus](https://img.shields.io/badge/CAN_Bus-444444?style=for-the-badge)
-![Modbus](https://img.shields.io/badge/Modbus_RTU-555555?style=for-the-badge)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![CAN Bus](https://img.shields.io/badge/CAN_Bus-444444?style=for-the-badge)
+![Modbus](https://img.shields.io/badge/Modbus-666666?style=for-the-badge)
 
-**Software**
+**Backend & Web**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-0F0F11?style=for-the-badge&logo=angular&logoColor=white)
 
 ---
 
 ## 🧭 Featured projects
 
-- **SentinelIQ**: Bearing fault detection for predictive maintenance, with a Siamese CNN (85.8% accuracy, 10 classes) served through FastAPI
-- **CacheGuardian**: Semantic cache for LLMs that prevents false-positive matches using entity extraction and cross-encoder revalidation
-- **SmartStock RFID**: Real-time RFID inventory system for the textile industry, with natural-language database queries
-- **RightWay AI**: V2X autonomous vehicle prototype built in a 48-hour hackathon (Q-learning, ESP32, CAN bus security)
+- **SentinelIQ**: Multi-agent predictive maintenance. Few-shot bearing fault diagnosis with a Siamese CNN (85.7% accuracy, F2 0.879) and LangGraph agents
+- **CacheGuardian**: Semantic cache for LLMs that blocks false-positive hits (0% false positives on benchmarks)
+- **Mars Terrain Classification**: ResNet18 fine-tuned on 65k NASA HiRISE images (94.8% test accuracy, 0.80 macro-F1)
+- **InterviewMate**: Real-time voice interview simulator (speech-to-text, LLM agent, text-to-speech), co-developed with a teammate
+- **ProdTack**: ESP32 and RFID production tracking for textile workshops, with ML anomaly detection
+- **Smart Textile CNC**: Arduino/GRBL cutting machine with nesting optimization and toolpaths from DXF files
+
+---
+
+## 💼 Experience
+
+- **IoT & Full-Stack Developer Intern, DIVA Textile** (2026): RFID stock management with natural-language database queries
+- **Full-Stack Developer Intern, DIVA Textile** (2025): production dashboard with role-based access and anomaly tracking
+
+## 📜 Certifications
+
+**NVIDIA**: Predictive Maintenance · Anomaly Detection · Computer Vision · Deep Learning Fundamentals · LLM Prompt Engineering
 
 ---
 
