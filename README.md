@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ahmed Naoui 👋</h1>
 
-<p align="center">AI & Embedded Systems Engineer in the making, building intelligent systems from the sensor to the model.</p>
+<p align="center">AI Engineering student building intelligent systems, from research ideas to connected devices.</p>
 
 <p align="center">
   💼 <a href="https://linkedin.com/in/ahmed-naoui-6b0a54348">LinkedIn</a> · 📫 <a href="mailto:naouia713@gmail.com">Email</a>
@@ -10,9 +10,41 @@
 
 ## 🚀 About me
 
-- 🎓 Final-year Applied Computer Science Engineering student at **ENISo**, specializing in AI and embedded systems
-- 🤖 Interested in deep learning, computer vision, LLMs and edge AI
+- 🎓 Final-year Applied Computer Science Engineering student at **ENISo**, specializing in AI
+- 🤖 Focused on deep learning, computer vision and LLM systems
+- 📡 I also connect AI to the physical world through IoT
 - 🔭 Currently working on **SentinelIQ**, a multi-agent predictive maintenance system
+
+---
+
+## 🔬 Concepts applied in my projects
+
+- **Representation learning:** Siamese networks, contrastive loss, few-shot classification
+- **Computer vision:** CNNs, transfer learning, class imbalance, leakage-free evaluation
+- **LLM systems:** semantic caching, cross-encoder revalidation, agent orchestration, function calling
+- **Evaluation and observability:** benchmarking, accuracy, F1 and F2 scores, LLM tracing
+
+## 📚 Research interests I'm exploring
+
+- **Efficient AI:** knowledge distillation, quantization, pruning, edge deployment
+- **LLMs:** fine-tuning (LoRA), alignment (RLHF, DPO), mixture of experts
+- **Architectures:** Transformers, Vision Transformers, diffusion models, GANs
+- **Reinforcement learning:** DQN, PPO
+
+---
+
+## 🧠 AI projects
+
+- **SentinelIQ**: Multi-agent predictive maintenance. Few-shot bearing fault diagnosis with a Siamese CNN (85.7% accuracy, F2 0.879) and LangGraph agents
+- **Mars Terrain Classification**: ResNet18 fine-tuned on 65k NASA HiRISE images (94.8% test accuracy, 0.80 macro-F1)
+- **CacheGuardian**: Semantic cache for LLMs that blocks false-positive hits (0/31 on hand-written entity traps)
+- **InterviewMate**: Real-time voice interview simulator (speech-to-text, LLM agent, text-to-speech), co-developed with a teammate
+
+## 📡 IoT projects
+
+- **GreenBot**: LLM-controlled smart greenhouse (ESP32, MQTT, FastAPI, Groq), team project
+- **ProdTack**: ESP32 and RFID production tracking for textile workshops, with ML anomaly detection
+- **Smart Textile CNC**: Arduino/GRBL cutting machine with nesting optimization and toolpaths from DXF files
 
 ---
 
@@ -34,14 +66,12 @@
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
 
-**Embedded & IoT**
+**IoT & Embedded**
 
 ![C](https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![CAN Bus](https://img.shields.io/badge/CAN_Bus-444444?style=for-the-badge)
-![Modbus](https://img.shields.io/badge/Modbus-666666?style=for-the-badge)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
 **Backend & Web**
 
@@ -50,17 +80,6 @@
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-0F0F11?style=for-the-badge&logo=angular&logoColor=white)
-
----
-
-## 🧭 Featured projects
-
-- **SentinelIQ**: Multi-agent predictive maintenance. Few-shot bearing fault diagnosis with a Siamese CNN (85.7% accuracy, F2 0.879) and LangGraph agents
-- **CacheGuardian**: Semantic cache for LLMs that blocks false-positive hits (0% false positives on benchmarks)
-- **Mars Terrain Classification**: ResNet18 fine-tuned on 65k NASA HiRISE images (94.8% test accuracy, 0.80 macro-F1)
-- **InterviewMate**: Real-time voice interview simulator (speech-to-text, LLM agent, text-to-speech), co-developed with a teammate
-- **ProdTack**: ESP32 and RFID production tracking for textile workshops, with ML anomaly detection
-- **Smart Textile CNC**: Arduino/GRBL cutting machine with nesting optimization and toolpaths from DXF files
 
 ---
 
@@ -75,4 +94,4 @@
 
 ---
 
-<p align="center"><i>Open to AI, edge AI and embedded AI PFE internships from February 2027.</i></p>
+<p align="center"><i>Open to AI and Edge AI PFE internships from February 2027.</i></p>
